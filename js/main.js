@@ -69,9 +69,9 @@
     "wiz.cta": "Discuss it with our technical office",
     "wiz.reset": "Start over",
 
-    "vid.kicker": "Machines in action",
-    "vid.title": "Watch the lines at work. No password.",
-    "vid.sub": "The best way to evaluate a line is to see it running. Here are the videos of our installations, open to everyone.",
+    "vid.kicker": "Videos",
+    "vid.title": "Our lines at work",
+    "vid.sub": "The best way to evaluate a line is to see it running: here are the videos of our installations.",
     "vid.l1": "cutting & chamfering",
     "vid.l2": "complete line",
     "vid.l3": "heavy wall",
