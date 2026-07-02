@@ -27,7 +27,7 @@
 
     "hero.badge": "Cartigliano · Vicenza · Italy · since 1997",
     "hero.title": "Automatic lines for tube cutting and machining. <em>Tailor-made.</em>",
-    "hero.lead": "From cutting to finishing in a single line: cut, inner and outer chamfer, boring, turning and end-machining. Every system is designed around your tube, your wall thickness and your throughput.",
+    "hero.lead": "From cutting to finishing in a single line: cut, inner and outer chamfer, boring, turning and end-machining. Every system is configured around the part you need to produce and the output rate you need.",
     "hero.cta1": "Request a quote",
     "hero.cta2": "Watch the machines in action",
 
@@ -37,11 +37,11 @@
     "trust.custom": "lines configured to order",
 
     "fam.kicker": "Production range",
-    "fam.title": "Four families, one logic: the right line for your need",
-    "fam.sub": "We don't sell machines off the shelf: every line starts from a proven base and is configured with the options your part requires.",
+    "fam.title": "The range: four line families",
+    "fam.sub": "Every line starts from a proven base and is configured with the options your part requires.",
     "fam.link": "Ask for an assessment",
     "fam.1.title": "Cutting and chamfering lines",
-    "fam.1.desc": "Cut, outer chamfer, inner chamfer and boring performed directly on the cutting head with a system of our own design. Available as stand-alone or full-optional for in-line integration. For clean, thin-walled tubes there is the chipless version, with scoring discs or rolling.",
+    "fam.1.desc": "Cut, outer chamfer, inner chamfer and boring performed directly on the cutting head with a system of our own design. Available as stand-alone or full-optional for in-line integration. If the tube has to stay clean, with no chips, there is a scoring-disc or rolling version for moderate wall thicknesses.",
     "fam.1.chip": "ID/OD chamfer + boring",
     "fam.2.title": "Cutting and turning lines",
     "fam.2.desc": "Two stations working simultaneously: a cutting machine paired with a CNC turning station. Higher precision, deeper turning capacity, different operations on the two ends of the same tube and high throughput.",
@@ -70,7 +70,7 @@
     "wiz.reset": "Start over",
 
     "vid.kicker": "Machines in action",
-    "vid.title": "Watch the lines at work. No sign-up.",
+    "vid.title": "Watch the lines at work. No password.",
     "vid.sub": "The best way to evaluate a line is to see it running. Here are the videos of our installations, open to everyone.",
     "vid.l1": "cutting & chamfering",
     "vid.l2": "complete line",
@@ -85,8 +85,8 @@
     "vid.modalCta": "Request a live demo",
 
     "cus.kicker": "Company · since 1997",
-    "cus.title": "Every line is designed around your need",
-    "cus.p1": "Meccanica Borsatto was born in 1997 from an engineering design firm: our DNA is the project, not mass production. In almost thirty years we have installed lines across Italy and in several areas of the world, specialising in the orbital machining system.",
+    "cus.title": "The design comes first, then the machine",
+    "cus.p1": "Meccanica Borsatto was founded in 1997 by an engineering design firm, and it still shows: every line starts from a design developed with the customer, not from a catalogue model. In almost thirty years we have installed systems in Italy and abroad, and we specialise in orbital machining.",
     "cus.s1.t": "Base or full optional",
     "cus.s1.d": "Stand-alone machines or ready for in-line integration: bar head/tail separation, internal cleaning station, connection to conveyor belts.",
     "cus.s2.t": "Additional stations",
@@ -94,7 +94,7 @@
     "cus.s3.t": "Close cooperation with the customer",
     "cus.s3.d": "We evaluate the possible solutions together and configure the most suitable line: every supply is a tailor-made product.",
 
-    "sw.kicker": "Beyond the machine",
+    "sw.kicker": "Software and service",
     "sw.title": "Control software and service for the whole life of the line",
     "sw.sw.title": "Software",
     "sw.1.t": "Standard optimisation",
@@ -116,8 +116,8 @@
     "sv.3.d": "continuous supply of spare parts, directly from the manufacturer.",
 
     "ct.kicker": "Contact",
-    "ct.title": "Let's talk about your tube",
-    "ct.sub": "Tell us what you need to produce: our technical office replies with a concrete proposal, not a brochure.",
+    "ct.title": "Tell us what you need to produce",
+    "ct.sub": "A couple of lines about the part, material and volumes are enough: our technical office replies directly with a concrete proposal.",
     "ct.addr": "Headquarters",
     "ct.phone": "Phone",
     "ct.vat": "VAT no.",
